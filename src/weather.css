@@ -9,7 +9,7 @@ body {
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-  background: url(/weather_app/assets/images/background.jpg);
+  background: url(/assets/images/background.jpg);
   background-size: cover;
   background-position: center;
 }
@@ -76,7 +76,7 @@ body {
 .weather-box,
 .weather-details,
 .not-found {
-    overflow: hidden;
+  overflow: hidden;
   visibility: hidden;
 }
 .weather-box.active,
@@ -176,10 +176,10 @@ body {
   margin-top: 12px;
 }
 .city-hide {
-    display: none;
+  display: none;
 }
 @media (max-width: 480px) {
-    .container {
-        width: 90%;
+  .container {
+    width: 90%;
   }
 }
